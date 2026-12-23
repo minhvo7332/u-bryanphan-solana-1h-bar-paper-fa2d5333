@@ -1,0 +1,4451 @@
+{
+ "FARTCOIN": {
+  "ceiling_micro_usdc": "263480408",
+  "trades": 106,
+  "schedule": [
+   {
+    "bar": 1,
+    "side": "buy",
+    "notional_quote_units": "65000000",
+    "qty": "489585060",
+    "price": "1326327237"
+   },
+   {
+    "bar": 2,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1168381911",
+    "price": "1282542964"
+   },
+   {
+    "bar": 3,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1169924386",
+    "price": "1280852008"
+   },
+   {
+    "bar": 4,
+    "side": "buy",
+    "notional_quote_units": "50000000",
+    "qty": "390767096",
+    "price": "1278255013"
+   },
+   {
+    "bar": 6,
+    "side": "buy",
+    "notional_quote_units": "115000000",
+    "qty": "883387631",
+    "price": "1300504964"
+   },
+   {
+    "bar": 7,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1167333140",
+    "price": "1283695243"
+   },
+   {
+    "bar": 8,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1176903407",
+    "price": "1273256573"
+   },
+   {
+    "bar": 9,
+    "side": "sell",
+    "notional_quote_units": "150161248",
+    "qty": "1173105105",
+    "price": "1281313670"
+   },
+   {
+    "bar": 10,
+    "side": "buy",
+    "notional_quote_units": "80000000",
+    "qty": "621094261",
+    "price": "1286761204"
+   },
+   {
+    "bar": 11,
+    "side": "sell",
+    "notional_quote_units": "64877926",
+    "qty": "500421776",
+    "price": "1297762665"
+   },
+   {
+    "bar": 12,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1157259748",
+    "price": "1294869196"
+   },
+   {
+    "bar": 13,
+    "side": "sell",
+    "notional_quote_units": "125154276",
+    "qty": "965166909",
+    "price": "1298009235"
+   },
+   {
+    "bar": 14,
+    "side": "buy",
+    "notional_quote_units": "120000000",
+    "qty": "926175083",
+    "price": "1294355702"
+   },
+   {
+    "bar": 15,
+    "side": "sell",
+    "notional_quote_units": "149818817",
+    "qty": "1149576101",
+    "price": "1304557277"
+   },
+   {
+    "bar": 16,
+    "side": "sell",
+    "notional_quote_units": "150072708",
+    "qty": "1122277133",
+    "price": "1338554684"
+   },
+   {
+    "bar": 17,
+    "side": "sell",
+    "notional_quote_units": "149904933",
+    "qty": "1125934587",
+    "price": "1332714971"
+   },
+   {
+    "bar": 18,
+    "side": "sell",
+    "notional_quote_units": "149786984",
+    "qty": "1154656822",
+    "price": "1298540991"
+   },
+   {
+    "bar": 19,
+    "side": "sell",
+    "notional_quote_units": "149715017",
+    "qty": "1160161112",
+    "price": "1291759227"
+   },
+   {
+    "bar": 20,
+    "side": "sell",
+    "notional_quote_units": "98771260",
+    "qty": "775056339",
+    "price": "1275650895"
+   },
+   {
+    "bar": 22,
+    "side": "buy",
+    "notional_quote_units": "15000000",
+    "qty": "124440078",
+    "price": "1204194030"
+   },
+   {
+    "bar": 23,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1251310230",
+    "price": "1197544752"
+   },
+   {
+    "bar": 24,
+    "side": "sell",
+    "notional_quote_units": "150025536",
+    "qty": "1262484525",
+    "price": "1189525171"
+   },
+   {
+    "bar": 25,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1317403398",
+    "price": "1137464805"
+   },
+   {
+    "bar": 26,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1320595137",
+    "price": "1134715673"
+   },
+   {
+    "bar": 27,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1305760439",
+    "price": "1147607137"
+   },
+   {
+    "bar": 28,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1282918908",
+    "price": "1168039531"
+   },
+   {
+    "bar": 29,
+    "side": "sell",
+    "notional_quote_units": "49906589",
+    "qty": "420426906",
+    "price": "1188233804"
+   },
+   {
+    "bar": 31,
+    "side": "buy",
+    "notional_quote_units": "60000000",
+    "qty": "508484634",
+    "price": "1178796683"
+   },
+   {
+    "bar": 32,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1285066446",
+    "price": "1166087562"
+   },
+   {
+    "bar": 33,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1283976096",
+    "price": "1167077802"
+   },
+   {
+    "bar": 34,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1282976861",
+    "price": "1167986770"
+   },
+   {
+    "bar": 35,
+    "side": "sell",
+    "notional_quote_units": "150304456",
+    "qty": "1271601222",
+    "price": "1183192564"
+   },
+   {
+    "bar": 36,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1270976424",
+    "price": "1179014788"
+   },
+   {
+    "bar": 37,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1267799295",
+    "price": "1181969422"
+   },
+   {
+    "bar": 38,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1273435149",
+    "price": "1176738368"
+   },
+   {
+    "bar": 39,
+    "side": "sell",
+    "notional_quote_units": "150447372",
+    "qty": "1255982929",
+    "price": "1199044724"
+   },
+   {
+    "bar": 40,
+    "side": "sell",
+    "notional_quote_units": "10002925",
+    "qty": "83518542",
+    "price": "1198888133"
+   },
+   {
+    "bar": 41,
+    "side": "sell",
+    "notional_quote_units": "150382581",
+    "qty": "1255120933",
+    "price": "1199351484"
+   },
+   {
+    "bar": 42,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1262325947",
+    "price": "1187094350"
+   },
+   {
+    "bar": 43,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1270755944",
+    "price": "1179219351"
+   },
+   {
+    "bar": 44,
+    "side": "sell",
+    "notional_quote_units": "150254082",
+    "qty": "1259571605",
+    "price": "1194092393"
+   },
+   {
+    "bar": 45,
+    "side": "sell",
+    "notional_quote_units": "150194180",
+    "qty": "1265693418",
+    "price": "1187843146"
+   },
+   {
+    "bar": 46,
+    "side": "buy",
+    "notional_quote_units": "110000000",
+    "qty": "917304556",
+    "price": "1197966360"
+   },
+   {
+    "bar": 47,
+    "side": "buy",
+    "notional_quote_units": "50000000",
+    "qty": "415081014",
+    "price": "1203379540"
+   },
+   {
+    "bar": 48,
+    "side": "sell",
+    "notional_quote_units": "149877398",
+    "qty": "1228512619",
+    "price": "1221211932"
+   },
+   {
+    "bar": 49,
+    "side": "sell",
+    "notional_quote_units": "149938029",
+    "qty": "1220622842",
+    "price": "1229602736"
+   },
+   {
+    "bar": 51,
+    "side": "sell",
+    "notional_quote_units": "69845770",
+    "qty": "575401845",
+    "price": "1215075808"
+   },
+   {
+    "bar": 52,
+    "side": "sell",
+    "notional_quote_units": "59867680",
+    "qty": "495366943",
+    "price": "1209761971"
+   },
+   {
+    "bar": 53,
+    "side": "buy",
+    "notional_quote_units": "20000000",
+    "qty": "166241262",
+    "price": "1201867676"
+   },
+   {
+    "bar": 55,
+    "side": "sell",
+    "notional_quote_units": "149805664",
+    "qty": "1245345103",
+    "price": "1204129041"
+   },
+   {
+    "bar": 56,
+    "side": "sell",
+    "notional_quote_units": "34944718",
+    "qty": "290701468",
+    "price": "1203285912"
+   },
+   {
+    "bar": 61,
+    "side": "sell",
+    "notional_quote_units": "139774156",
+    "qty": "1147349881",
+    "price": "1219454271"
+   },
+   {
+    "bar": 64,
+    "side": "sell",
+    "notional_quote_units": "150853423",
+    "qty": "1240653090",
+    "price": "1217136598"
+   },
+   {
+    "bar": 70,
+    "side": "sell",
+    "notional_quote_units": "150059577",
+    "qty": "1244951661",
+    "price": "1206551160"
+   },
+   {
+    "bar": 71,
+    "side": "buy",
+    "notional_quote_units": "75000000",
+    "qty": "624832702",
+    "price": "1199120975"
+   },
+   {
+    "bar": 72,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1248860875",
+    "price": "1199893462"
+   },
+   {
+    "bar": 73,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1248706975",
+    "price": "1200041346"
+   },
+   {
+    "bar": 74,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1245197464",
+    "price": "1203423588"
+   },
+   {
+    "bar": 75,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1248420060",
+    "price": "1200317143"
+   },
+   {
+    "bar": 78,
+    "side": "buy",
+    "notional_quote_units": "50000000",
+    "qty": "412159813",
+    "price": "1211908544"
+   },
+   {
+    "bar": 79,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1235741686",
+    "price": "1212632071"
+   },
+   {
+    "bar": 80,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1237059650",
+    "price": "1211340132"
+   },
+   {
+    "bar": 81,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1236165845",
+    "price": "1212215987"
+   },
+   {
+    "bar": 83,
+    "side": "sell",
+    "notional_quote_units": "74917553",
+    "qty": "616251379",
+    "price": "1216914860"
+   },
+   {
+    "bar": 84,
+    "side": "sell",
+    "notional_quote_units": "149751783",
+    "qty": "1230380505",
+    "price": "1218335996"
+   },
+   {
+    "bar": 85,
+    "side": "sell",
+    "notional_quote_units": "149826620",
+    "qty": "1231169973",
+    "price": "1218163217"
+   },
+   {
+    "bar": 86,
+    "side": "sell",
+    "notional_quote_units": "149743056",
+    "qty": "1222870278",
+    "price": "1225746937"
+   },
+   {
+    "bar": 87,
+    "side": "sell",
+    "notional_quote_units": "149652831",
+    "qty": "1220931172",
+    "price": "1226953966"
+   },
+   {
+    "bar": 88,
+    "side": "sell",
+    "notional_quote_units": "149684271",
+    "qty": "1225143436",
+    "price": "1222992362"
+   },
+   {
+    "bar": 89,
+    "side": "sell",
+    "notional_quote_units": "119702377",
+    "qty": "983269616",
+    "price": "1218609813"
+   },
+   {
+    "bar": 90,
+    "side": "buy",
+    "notional_quote_units": "30000000",
+    "qty": "247195883",
+    "price": "1212398831"
+   },
+   {
+    "bar": 91,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1238342762",
+    "price": "1210084999"
+   },
+   {
+    "bar": 92,
+    "side": "buy",
+    "notional_quote_units": "105000000",
+    "qty": "870358129",
+    "price": "1205193545"
+   },
+   {
+    "bar": 93,
+    "side": "sell",
+    "notional_quote_units": "149921726",
+    "qty": "1235588773",
+    "price": "1214577228"
+   },
+   {
+    "bar": 94,
+    "side": "sell",
+    "notional_quote_units": "149813584",
+    "qty": "1230217738",
+    "price": "1219000051"
+   },
+   {
+    "bar": 96,
+    "side": "sell",
+    "notional_quote_units": "149906542",
+    "qty": "1223397403",
+    "price": "1226556465"
+   },
+   {
+    "bar": 97,
+    "side": "sell",
+    "notional_quote_units": "19973976",
+    "qty": "164009166",
+    "price": "1219076432"
+   },
+   {
+    "bar": 100,
+    "side": "sell",
+    "notional_quote_units": "49922103",
+    "qty": "405646740",
+    "price": "1231911212"
+   },
+   {
+    "bar": 101,
+    "side": "sell",
+    "notional_quote_units": "149778366",
+    "qty": "1232875987",
+    "price": "1216085780"
+   },
+   {
+    "bar": 105,
+    "side": "buy",
+    "notional_quote_units": "115000000",
+    "qty": "950481032",
+    "price": "1208703762"
+   },
+   {
+    "bar": 106,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1248018147",
+    "price": "1200703694"
+   },
+   {
+    "bar": 107,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1248411456",
+    "price": "1200325415"
+   },
+   {
+    "bar": 109,
+    "side": "sell",
+    "notional_quote_units": "149736799",
+    "qty": "1247647301",
+    "price": "1201354629"
+   },
+   {
+    "bar": 110,
+    "side": "sell",
+    "notional_quote_units": "54872512",
+    "qty": "454979038",
+    "price": "1207252118"
+   },
+   {
+    "bar": 111,
+    "side": "sell",
+    "notional_quote_units": "149782575",
+    "qty": "1250927941",
+    "price": "1198570303"
+   },
+   {
+    "bar": 113,
+    "side": "sell",
+    "notional_quote_units": "149664819",
+    "qty": "1259766965",
+    "price": "1189224984"
+   },
+   {
+    "bar": 114,
+    "side": "buy",
+    "notional_quote_units": "40000000",
+    "qty": "340986340",
+    "price": "1171894450"
+   },
+   {
+    "bar": 115,
+    "side": "buy",
+    "notional_quote_units": "25000000",
+    "qty": "212644022",
+    "price": "1174498096"
+   },
+   {
+    "bar": 116,
+    "side": "sell",
+    "notional_quote_units": "125529152",
+    "qty": "1077491504",
+    "price": "1166179104"
+   },
+   {
+    "bar": 117,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1280889648",
+    "price": "1169890007"
+   },
+   {
+    "bar": 118,
+    "side": "sell",
+    "notional_quote_units": "150104196",
+    "qty": "1267659150",
+    "price": "1185290635"
+   },
+   {
+    "bar": 120,
+    "side": "buy",
+    "notional_quote_units": "130000000",
+    "qty": "1112354608",
+    "price": "1167523369"
+   },
+   {
+    "bar": 121,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1284748406",
+    "price": "1166376228"
+   },
+   {
+    "bar": 122,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1284870473",
+    "price": "1166265418"
+   },
+   {
+    "bar": 123,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1290266490",
+    "price": "1161387985"
+   },
+   {
+    "bar": 124,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1292100575",
+    "price": "1159739442"
+   },
+   {
+    "bar": 125,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1286583784",
+    "price": "1164712332"
+   },
+   {
+    "bar": 126,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1294852933",
+    "price": "1157274283"
+   },
+   {
+    "bar": 127,
+    "side": "buy",
+    "notional_quote_units": "65000000",
+    "qty": "566638464",
+    "price": "1145968797"
+   },
+   {
+    "bar": 128,
+    "side": "buy",
+    "notional_quote_units": "60000000",
+    "qty": "519826797",
+    "price": "1153076377"
+   },
+   {
+    "bar": 129,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1305361651",
+    "price": "1147957731"
+   },
+   {
+    "bar": 130,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1291032318",
+    "price": "1160699061"
+   },
+   {
+    "bar": 131,
+    "side": "buy",
+    "notional_quote_units": "10000000",
+    "qty": "86058523",
+    "price": "1160837945"
+   },
+   {
+    "bar": 132,
+    "side": "buy",
+    "notional_quote_units": "65000000",
+    "qty": "557450552",
+    "price": "1164856680"
+   },
+   {
+    "bar": 134,
+    "side": "buy",
+    "notional_quote_units": "10000000",
+    "qty": "84298360",
+    "price": "1185076427"
+   },
+   {
+    "bar": 135,
+    "side": "sell",
+    "notional_quote_units": "149738785",
+    "qty": "1256358542",
+    "price": "1193040596"
+   }
+  ]
+ },
+ "JITOSOL": {
+  "ceiling_micro_usdc": "158143462",
+  "trades": 92,
+  "schedule": [
+   {
+    "bar": 1,
+    "side": "buy",
+    "notional_quote_units": "125000000",
+    "qty": "937083832",
+    "price": "1332591553"
+   },
+   {
+    "bar": 2,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1148267266",
+    "price": "1305009769"
+   },
+   {
+    "bar": 3,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1147686670",
+    "price": "1305669952"
+   },
+   {
+    "bar": 4,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1149263545",
+    "price": "1303878476"
+   },
+   {
+    "bar": 5,
+    "side": "buy",
+    "notional_quote_units": "50000000",
+    "qty": "381992565",
+    "price": "1307617073"
+   },
+   {
+    "bar": 6,
+    "side": "sell",
+    "notional_quote_units": "44932968",
+    "qty": "342931359",
+    "price": "1311572862"
+   },
+   {
+    "bar": 7,
+    "side": "buy",
+    "notional_quote_units": "20000000",
+    "qty": "152806363",
+    "price": "1307537172"
+   },
+   {
+    "bar": 8,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1147449012",
+    "price": "1305940380"
+   },
+   {
+    "bar": 9,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1145262963",
+    "price": "1308433127"
+   },
+   {
+    "bar": 10,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "38128896",
+    "price": "1310030059"
+   },
+   {
+    "bar": 13,
+    "side": "sell",
+    "notional_quote_units": "149928361",
+    "qty": "1143714770",
+    "price": "1312201643"
+   },
+   {
+    "bar": 14,
+    "side": "sell",
+    "notional_quote_units": "149813716",
+    "qty": "1142014087",
+    "price": "1313150878"
+   },
+   {
+    "bar": 15,
+    "side": "sell",
+    "notional_quote_units": "149813909",
+    "qty": "1130587232",
+    "price": "1326424613"
+   },
+   {
+    "bar": 16,
+    "side": "sell",
+    "notional_quote_units": "149795561",
+    "qty": "1120732284",
+    "price": "1337924409"
+   },
+   {
+    "bar": 17,
+    "side": "sell",
+    "notional_quote_units": "124813064",
+    "qty": "938543072",
+    "price": "1331190937"
+   },
+   {
+    "bar": 21,
+    "side": "buy",
+    "notional_quote_units": "95000000",
+    "qty": "755353010",
+    "price": "1256432406"
+   },
+   {
+    "bar": 22,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1177060443",
+    "price": "1273086704"
+   },
+   {
+    "bar": 23,
+    "side": "buy",
+    "notional_quote_units": "75000000",
+    "qty": "592119288",
+    "price": "1265370027"
+   },
+   {
+    "bar": 24,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1201584189",
+    "price": "1247103626"
+   },
+   {
+    "bar": 25,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1212307212",
+    "price": "1236072824"
+   },
+   {
+    "bar": 26,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1222745581",
+    "price": "1225520683"
+   },
+   {
+    "bar": 27,
+    "side": "buy",
+    "notional_quote_units": "100000000",
+    "qty": "800885874",
+    "price": "1247368735"
+   },
+   {
+    "bar": 28,
+    "side": "sell",
+    "notional_quote_units": "149889440",
+    "qty": "1186490407",
+    "price": "1264565476"
+   },
+   {
+    "bar": 29,
+    "side": "sell",
+    "notional_quote_units": "150015226",
+    "qty": "1183261632",
+    "price": "1269080218"
+   },
+   {
+    "bar": 31,
+    "side": "sell",
+    "notional_quote_units": "149796939",
+    "qty": "1171718007",
+    "price": "1279718207"
+   },
+   {
+    "bar": 32,
+    "side": "sell",
+    "notional_quote_units": "29954524",
+    "qty": "236484009",
+    "price": "1267929697"
+   },
+   {
+    "bar": 33,
+    "side": "sell",
+    "notional_quote_units": "19969518",
+    "qty": "157474754",
+    "price": "1269378626"
+   },
+   {
+    "bar": 35,
+    "side": "sell",
+    "notional_quote_units": "150019563",
+    "qty": "1184986389",
+    "price": "1267269688"
+   },
+   {
+    "bar": 36,
+    "side": "sell",
+    "notional_quote_units": "149803201",
+    "qty": "1190643986",
+    "price": "1259428989"
+   },
+   {
+    "bar": 37,
+    "side": "sell",
+    "notional_quote_units": "149792800",
+    "qty": "1189864470",
+    "price": "1260166575"
+   },
+   {
+    "bar": 38,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1206953082",
+    "price": "1241556131"
+   },
+   {
+    "bar": 39,
+    "side": "sell",
+    "notional_quote_units": "70043519",
+    "qty": "566908607",
+    "price": "1236771372"
+   },
+   {
+    "bar": 40,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1212826355",
+    "price": "1235543731"
+   },
+   {
+    "bar": 41,
+    "side": "sell",
+    "notional_quote_units": "150210014",
+    "qty": "1210727978",
+    "price": "1241900565"
+   },
+   {
+    "bar": 42,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1215783209",
+    "price": "1232538818"
+   },
+   {
+    "bar": 43,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1217112838",
+    "price": "1231192337"
+   },
+   {
+    "bar": 44,
+    "side": "buy",
+    "notional_quote_units": "75000000",
+    "qty": "605316240",
+    "price": "1237782748"
+   },
+   {
+    "bar": 47,
+    "side": "buy",
+    "notional_quote_units": "30000000",
+    "qty": "239934089",
+    "price": "1249093036"
+   },
+   {
+    "bar": 48,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1192943934",
+    "price": "1256136149"
+   },
+   {
+    "bar": 50,
+    "side": "sell",
+    "notional_quote_units": "94755199",
+    "qty": "751084829",
+    "price": "1262840712"
+   },
+   {
+    "bar": 51,
+    "side": "sell",
+    "notional_quote_units": "149790406",
+    "qty": "1186686927",
+    "price": "1263520683"
+   },
+   {
+    "bar": 52,
+    "side": "sell",
+    "notional_quote_units": "149658239",
+    "qty": "1191839786",
+    "price": "1256947877"
+   },
+   {
+    "bar": 56,
+    "side": "buy",
+    "notional_quote_units": "45000000",
+    "qty": "359338715",
+    "price": "1251048052"
+   },
+   {
+    "bar": 57,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1201371193",
+    "price": "1247324730"
+   },
+   {
+    "bar": 58,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "40078528",
+    "price": "1246303257"
+   },
+   {
+    "bar": 59,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "39915698",
+    "price": "1251387360"
+   },
+   {
+    "bar": 63,
+    "side": "buy",
+    "notional_quote_units": "50000000",
+    "qty": "399327740",
+    "price": "1250852243"
+   },
+   {
+    "bar": 64,
+    "side": "sell",
+    "notional_quote_units": "150301761",
+    "qty": "1199951383",
+    "price": "1253819254"
+   },
+   {
+    "bar": 68,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "39840159",
+    "price": "1253760055"
+   },
+   {
+    "bar": 69,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1199019967",
+    "price": "1249770680"
+   },
+   {
+    "bar": 70,
+    "side": "sell",
+    "notional_quote_units": "150054318",
+    "qty": "1200277756",
+    "price": "1251414705"
+   },
+   {
+    "bar": 71,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1201485862",
+    "price": "1247205687"
+   },
+   {
+    "bar": 72,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1201045766",
+    "price": "1247662697"
+   },
+   {
+    "bar": 76,
+    "side": "buy",
+    "notional_quote_units": "145000000",
+    "qty": "1158958379",
+    "price": "1249872321"
+   },
+   {
+    "bar": 77,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1200791052",
+    "price": "1247927353"
+   },
+   {
+    "bar": 79,
+    "side": "sell",
+    "notional_quote_units": "149771045",
+    "qty": "1199854768",
+    "price": "1249492606"
+   },
+   {
+    "bar": 80,
+    "side": "sell",
+    "notional_quote_units": "64892018",
+    "qty": "520384834",
+    "price": "1248248818"
+   },
+   {
+    "bar": 81,
+    "side": "sell",
+    "notional_quote_units": "149770429",
+    "qty": "1200288239",
+    "price": "1249036240"
+   },
+   {
+    "bar": 82,
+    "side": "sell",
+    "notional_quote_units": "129789520",
+    "qty": "1042051633",
+    "price": "1246765869"
+   },
+   {
+    "bar": 83,
+    "side": "sell",
+    "notional_quote_units": "149798130",
+    "qty": "1202147496",
+    "price": "1247335122"
+   },
+   {
+    "bar": 84,
+    "side": "sell",
+    "notional_quote_units": "84859857",
+    "qty": "681636530",
+    "price": "1246189114"
+   },
+   {
+    "bar": 89,
+    "side": "sell",
+    "notional_quote_units": "39942304",
+    "qty": "323213310",
+    "price": "1237024793"
+   },
+   {
+    "bar": 94,
+    "side": "sell",
+    "notional_quote_units": "54933031",
+    "qty": "445378160",
+    "price": "1234636652"
+   },
+   {
+    "bar": 95,
+    "side": "buy",
+    "notional_quote_units": "140000000",
+    "qty": "1140468199",
+    "price": "1226338446"
+   },
+   {
+    "bar": 96,
+    "side": "buy",
+    "notional_quote_units": "85000000",
+    "qty": "686992598",
+    "price": "1236039517"
+   },
+   {
+    "bar": 97,
+    "side": "buy",
+    "notional_quote_units": "95000000",
+    "qty": "771982932",
+    "price": "1229366558"
+   },
+   {
+    "bar": 98,
+    "side": "sell",
+    "notional_quote_units": "94801060",
+    "qty": "764325748",
+    "price": "1241564310"
+   },
+   {
+    "bar": 99,
+    "side": "sell",
+    "notional_quote_units": "149760623",
+    "qty": "1208459832",
+    "price": "1240509038"
+   },
+   {
+    "bar": 100,
+    "side": "sell",
+    "notional_quote_units": "149755005",
+    "qty": "1199102662",
+    "price": "1250142422"
+   },
+   {
+    "bar": 102,
+    "side": "buy",
+    "notional_quote_units": "20000000",
+    "qty": "160914685",
+    "price": "1241651744"
+   },
+   {
+    "bar": 103,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1213380102",
+    "price": "1234979869"
+   },
+   {
+    "bar": 104,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "40489937",
+    "price": "1233639853"
+   },
+   {
+    "bar": 106,
+    "side": "buy",
+    "notional_quote_units": "75000000",
+    "qty": "607338916",
+    "price": "1233660448"
+   },
+   {
+    "bar": 107,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1217516233",
+    "price": "1230784411"
+   },
+   {
+    "bar": 108,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1218373733",
+    "price": "1229918176"
+   },
+   {
+    "bar": 110,
+    "side": "sell",
+    "notional_quote_units": "89788184",
+    "qty": "728547445",
+    "price": "1233661093"
+   },
+   {
+    "bar": 111,
+    "side": "sell",
+    "notional_quote_units": "149777214",
+    "qty": "1217330499",
+    "price": "1231605904"
+   },
+   {
+    "bar": 114,
+    "side": "buy",
+    "notional_quote_units": "100000000",
+    "qty": "830063642",
+    "price": "1203522175"
+   },
+   {
+    "bar": 115,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1240527980",
+    "price": "1207953407"
+   },
+   {
+    "bar": 116,
+    "side": "sell",
+    "notional_quote_units": "150568893",
+    "qty": "1258342707",
+    "price": "1197762840"
+   },
+   {
+    "bar": 118,
+    "side": "sell",
+    "notional_quote_units": "150059366",
+    "qty": "1247542661",
+    "price": "1204043607"
+   },
+   {
+    "bar": 123,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1246959741",
+    "price": "1201722838"
+   },
+   {
+    "bar": 124,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1245968130",
+    "price": "1202679237"
+   },
+   {
+    "bar": 125,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1240799642",
+    "price": "1207688936"
+   },
+   {
+    "bar": 126,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1247793561",
+    "price": "1200919805"
+   },
+   {
+    "bar": 127,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1252566757",
+    "price": "1196343421"
+   },
+   {
+    "bar": 128,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1243869824",
+    "price": "1204708057"
+   },
+   {
+    "bar": 129,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "41640020",
+    "price": "1199567130"
+   },
+   {
+    "bar": 131,
+    "side": "buy",
+    "notional_quote_units": "110000000",
+    "qty": "910442248",
+    "price": "1206995833"
+   },
+   {
+    "bar": 133,
+    "side": "sell",
+    "notional_quote_units": "149761903",
+    "qty": "1232678486",
+    "price": "1216146929"
+   },
+   {
+    "bar": 134,
+    "side": "sell",
+    "notional_quote_units": "149782441",
+    "qty": "1230149194",
+    "price": "1218814556"
+   },
+   {
+    "bar": 135,
+    "side": "sell",
+    "notional_quote_units": "149733371",
+    "qty": "1227545064",
+    "price": "1221000026"
+   }
+  ]
+ },
+ "POPCAT": {
+  "ceiling_micro_usdc": "251981927",
+  "trades": 93,
+  "schedule": [
+   {
+    "bar": 1,
+    "side": "buy",
+    "notional_quote_units": "50000000",
+    "qty": "1149943941406",
+    "price": "4343690001"
+   },
+   {
+    "bar": 2,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3562285264757",
+    "price": "4206569347"
+   },
+   {
+    "bar": 3,
+    "side": "sell",
+    "notional_quote_units": "150116782",
+    "qty": "3592784532644",
+    "price": "4182467634"
+   },
+   {
+    "bar": 4,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3586372214656",
+    "price": "4178317002"
+   },
+   {
+    "bar": 5,
+    "side": "buy",
+    "notional_quote_units": "10000000",
+    "qty": "238744169533",
+    "price": "4184395380"
+   },
+   {
+    "bar": 7,
+    "side": "buy",
+    "notional_quote_units": "55000000",
+    "qty": "1309935524150",
+    "price": "4194481254"
+   },
+   {
+    "bar": 8,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3602036375460",
+    "price": "4160146772"
+   },
+   {
+    "bar": 9,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3593718856310",
+    "price": "4169775266"
+   },
+   {
+    "bar": 10,
+    "side": "buy",
+    "notional_quote_units": "110000000",
+    "qty": "2631893562965",
+    "price": "4175320824"
+   },
+   {
+    "bar": 11,
+    "side": "sell",
+    "notional_quote_units": "59902810",
+    "qty": "1421688507467",
+    "price": "4217715291"
+   },
+   {
+    "bar": 13,
+    "side": "sell",
+    "notional_quote_units": "149799910",
+    "qty": "3549579511676",
+    "price": "4224440118"
+   },
+   {
+    "bar": 14,
+    "side": "sell",
+    "notional_quote_units": "149799849",
+    "qty": "3556986767305",
+    "price": "4215641206"
+   },
+   {
+    "bar": 16,
+    "side": "sell",
+    "notional_quote_units": "149941467",
+    "qty": "3466661370779",
+    "price": "4329570818"
+   },
+   {
+    "bar": 17,
+    "side": "sell",
+    "notional_quote_units": "149771682",
+    "qty": "3492636402259",
+    "price": "4292505358"
+   },
+   {
+    "bar": 19,
+    "side": "sell",
+    "notional_quote_units": "4991691",
+    "qty": "119315956913",
+    "price": "4187779279"
+   },
+   {
+    "bar": 24,
+    "side": "buy",
+    "notional_quote_units": "40000000",
+    "qty": "1022807298393",
+    "price": "3906894296"
+   },
+   {
+    "bar": 25,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3954247742367",
+    "price": "3789595639"
+   },
+   {
+    "bar": 26,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3980216637727",
+    "price": "3764870449"
+   },
+   {
+    "bar": 27,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3933088917058",
+    "price": "3809982514"
+   },
+   {
+    "bar": 28,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3909132834650",
+    "price": "3833330980"
+   },
+   {
+    "bar": 29,
+    "side": "sell",
+    "notional_quote_units": "135012850",
+    "qty": "3498143989225",
+    "price": "3863420120"
+   },
+   {
+    "bar": 32,
+    "side": "buy",
+    "notional_quote_units": "130000000",
+    "qty": "3351821379053",
+    "price": "3874609811"
+   },
+   {
+    "bar": 33,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3868124621251",
+    "price": "3873970326"
+   },
+   {
+    "bar": 34,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3879116005413",
+    "price": "3862993522"
+   },
+   {
+    "bar": 35,
+    "side": "buy",
+    "notional_quote_units": "135000000",
+    "qty": "3432623855240",
+    "price": "3928918684"
+   },
+   {
+    "bar": 36,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3838235070983",
+    "price": "3904138158"
+   },
+   {
+    "bar": 37,
+    "side": "sell",
+    "notional_quote_units": "150315708",
+    "qty": "3819362462979",
+    "price": "3939562619"
+   },
+   {
+    "bar": 38,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3827411991705",
+    "price": "3915178202"
+   },
+   {
+    "bar": 39,
+    "side": "sell",
+    "notional_quote_units": "150237325",
+    "qty": "3839970827527",
+    "price": "3916376453"
+   },
+   {
+    "bar": 40,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3843191339554",
+    "price": "3899103291"
+   },
+   {
+    "bar": 41,
+    "side": "sell",
+    "notional_quote_units": "150283201",
+    "qty": "3808724435890",
+    "price": "3949711729"
+   },
+   {
+    "bar": 42,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3829499331837",
+    "price": "3913044161"
+   },
+   {
+    "bar": 43,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3850389248632",
+    "price": "3891814316"
+   },
+   {
+    "bar": 44,
+    "side": "sell",
+    "notional_quote_units": "145207271",
+    "qty": "3654181182795",
+    "price": "3977707100"
+   },
+   {
+    "bar": 45,
+    "side": "sell",
+    "notional_quote_units": "150292836",
+    "qty": "3711400526163",
+    "price": "4053544731"
+   },
+   {
+    "bar": 46,
+    "side": "sell",
+    "notional_quote_units": "114848637",
+    "qty": "2804446963557",
+    "price": "4099332345"
+   },
+   {
+    "bar": 47,
+    "side": "sell",
+    "notional_quote_units": "149640374",
+    "qty": "3617005109352",
+    "price": "4141276018"
+   },
+   {
+    "bar": 48,
+    "side": "sell",
+    "notional_quote_units": "149707577",
+    "qty": "3551982132291",
+    "price": "4218980549"
+   },
+   {
+    "bar": 49,
+    "side": "sell",
+    "notional_quote_units": "149793010",
+    "qty": "3600919605730",
+    "price": "4164018365"
+   },
+   {
+    "bar": 50,
+    "side": "sell",
+    "notional_quote_units": "144620068",
+    "qty": "3535618600963",
+    "price": "4094469738"
+   },
+   {
+    "bar": 51,
+    "side": "sell",
+    "notional_quote_units": "9987318",
+    "qty": "245000689753",
+    "price": "4080525928"
+   },
+   {
+    "bar": 53,
+    "side": "buy",
+    "notional_quote_units": "45000000",
+    "qty": "1103742805455",
+    "price": "4072959731"
+   },
+   {
+    "bar": 54,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "123126938413",
+    "price": "4056788924"
+   },
+   {
+    "bar": 56,
+    "side": "buy",
+    "notional_quote_units": "145000000",
+    "qty": "3564016977767",
+    "price": "4064374578"
+   },
+   {
+    "bar": 58,
+    "side": "buy",
+    "notional_quote_units": "10000000",
+    "qty": "245348741492",
+    "price": "4071755143"
+   },
+   {
+    "bar": 59,
+    "side": "sell",
+    "notional_quote_units": "150206422",
+    "qty": "3679208383683",
+    "price": "4086661138"
+   },
+   {
+    "bar": 60,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3671141494816",
+    "price": "4081836677"
+   },
+   {
+    "bar": 61,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3668518677620",
+    "price": "4084754997"
+   },
+   {
+    "bar": 62,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3690923536015",
+    "price": "4059959480"
+   },
+   {
+    "bar": 63,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3681359799157",
+    "price": "4070506774"
+   },
+   {
+    "bar": 64,
+    "side": "sell",
+    "notional_quote_units": "151695924",
+    "qty": "3682214640914",
+    "price": "4123816427"
+   },
+   {
+    "bar": 67,
+    "side": "buy",
+    "notional_quote_units": "130000000",
+    "qty": "3158281987039",
+    "price": "4112045743"
+   },
+   {
+    "bar": 68,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "122155878252",
+    "price": "4089037770"
+   },
+   {
+    "bar": 70,
+    "side": "sell",
+    "notional_quote_units": "150063425",
+    "qty": "3652105647758",
+    "price": "4113069398"
+   },
+   {
+    "bar": 71,
+    "side": "sell",
+    "notional_quote_units": "124819785",
+    "qty": "3059755995998",
+    "price": "4083486728"
+   },
+   {
+    "bar": 72,
+    "side": "sell",
+    "notional_quote_units": "114834188",
+    "qty": "2818185533241",
+    "price": "4078835027"
+   },
+   {
+    "bar": 73,
+    "side": "sell",
+    "notional_quote_units": "144793263",
+    "qty": "3561617054208",
+    "price": "4069449373"
+   },
+   {
+    "bar": 74,
+    "side": "sell",
+    "notional_quote_units": "49925489",
+    "qty": "1227773812036",
+    "price": "4070413012"
+   },
+   {
+    "bar": 76,
+    "side": "buy",
+    "notional_quote_units": "35000000",
+    "qty": "857918382130",
+    "price": "4075562516"
+   },
+   {
+    "bar": 77,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3670418145329",
+    "price": "4082641107"
+   },
+   {
+    "bar": 82,
+    "side": "sell",
+    "notional_quote_units": "149865060",
+    "qty": "3681684960450",
+    "price": "4074630992"
+   },
+   {
+    "bar": 83,
+    "side": "sell",
+    "notional_quote_units": "49935694",
+    "qty": "1225966107107",
+    "price": "4077248149"
+   },
+   {
+    "bar": 88,
+    "side": "sell",
+    "notional_quote_units": "94795675",
+    "qty": "2343361156795",
+    "price": "4049335980"
+   },
+   {
+    "bar": 90,
+    "side": "buy",
+    "notional_quote_units": "135000000",
+    "qty": "3351602060901",
+    "price": "4023896559"
+   },
+   {
+    "bar": 94,
+    "side": "sell",
+    "notional_quote_units": "9988104",
+    "qty": "244982904456",
+    "price": "4081143408"
+   },
+   {
+    "bar": 95,
+    "side": "sell",
+    "notional_quote_units": "150077793",
+    "qty": "3709910783833",
+    "price": "4049370211"
+   },
+   {
+    "bar": 96,
+    "side": "sell",
+    "notional_quote_units": "149866550",
+    "qty": "3685118483781",
+    "price": "4070875020"
+   },
+   {
+    "bar": 100,
+    "side": "sell",
+    "notional_quote_units": "149753188",
+    "qty": "3670241869336",
+    "price": "4084283746"
+   },
+   {
+    "bar": 102,
+    "side": "sell",
+    "notional_quote_units": "14972542",
+    "qty": "371845913993",
+    "price": "4030575520"
+   },
+   {
+    "bar": 104,
+    "side": "sell",
+    "notional_quote_units": "150053640",
+    "qty": "3779613372826",
+    "price": "3974053162"
+   },
+   {
+    "bar": 105,
+    "side": "buy",
+    "notional_quote_units": "135000000",
+    "qty": "3377460010526",
+    "price": "3993089469"
+   },
+   {
+    "bar": 106,
+    "side": "sell",
+    "notional_quote_units": "150291375",
+    "qty": "3775040452994",
+    "price": "3985170996"
+   },
+   {
+    "bar": 112,
+    "side": "buy",
+    "notional_quote_units": "10000000",
+    "qty": "253578793622",
+    "price": "3939603883"
+   },
+   {
+    "bar": 113,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3804467116174",
+    "price": "3938790780"
+   },
+   {
+    "bar": 114,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3850096710421",
+    "price": "3892110024"
+   },
+   {
+    "bar": 116,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3852671572459",
+    "price": "3889508804"
+   },
+   {
+    "bar": 117,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3858022253841",
+    "price": "3884114454"
+   },
+   {
+    "bar": 118,
+    "side": "sell",
+    "notional_quote_units": "150049794",
+    "qty": "3845452966994",
+    "price": "3905911621"
+   },
+   {
+    "bar": 119,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3855527149118",
+    "price": "3886628059"
+   },
+   {
+    "bar": 120,
+    "side": "buy",
+    "notional_quote_units": "75000000",
+    "qty": "1929098324661",
+    "price": "3883938887"
+   },
+   {
+    "bar": 122,
+    "side": "buy",
+    "notional_quote_units": "75000000",
+    "qty": "1925820139461",
+    "price": "3890550237"
+   },
+   {
+    "bar": 123,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3876833826029",
+    "price": "3865267554"
+   },
+   {
+    "bar": 124,
+    "side": "buy",
+    "notional_quote_units": "40000000",
+    "qty": "1034556208415",
+    "price": "3862525755"
+   },
+   {
+    "bar": 125,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3849866232409",
+    "price": "3892343031"
+   },
+   {
+    "bar": 126,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3870950289723",
+    "price": "3871142453"
+   },
+   {
+    "bar": 127,
+    "side": "buy",
+    "notional_quote_units": "10000000",
+    "qty": "260000234151",
+    "price": "3842304232"
+   },
+   {
+    "bar": 129,
+    "side": "buy",
+    "notional_quote_units": "85000000",
+    "qty": "2207885978437",
+    "price": "3845986651"
+   },
+   {
+    "bar": 130,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "3876318158965",
+    "price": "3865781751"
+   },
+   {
+    "bar": 131,
+    "side": "buy",
+    "notional_quote_units": "25000000",
+    "qty": "642143905934",
+    "price": "3889315116"
+   },
+   {
+    "bar": 132,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "127485743701",
+    "price": "3918085156"
+   },
+   {
+    "bar": 133,
+    "side": "sell",
+    "notional_quote_units": "149760933",
+    "qty": "3787565808691",
+    "price": "3957973337"
+   },
+   {
+    "bar": 134,
+    "side": "sell",
+    "notional_quote_units": "149660557",
+    "qty": "3776843735562",
+    "price": "3966549289"
+   },
+   {
+    "bar": 135,
+    "side": "sell",
+    "notional_quote_units": "149963162",
+    "qty": "3766535778519",
+    "price": "3985446707"
+   }
+  ]
+ },
+ "RAY": {
+  "ceiling_micro_usdc": "224030852",
+  "trades": 85,
+  "schedule": [
+   {
+    "bar": 2,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "85998450",
+    "price": "1742473264"
+   },
+   {
+    "bar": 3,
+    "side": "sell",
+    "notional_quote_units": "150190546",
+    "qty": "86992107",
+    "price": "1728212971"
+   },
+   {
+    "bar": 8,
+    "side": "buy",
+    "notional_quote_units": "110000000",
+    "qty": "66629026",
+    "price": "1649281196"
+   },
+   {
+    "bar": 9,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "91092006",
+    "price": "1645040064"
+   },
+   {
+    "bar": 10,
+    "side": "buy",
+    "notional_quote_units": "20000000",
+    "qty": "12114079",
+    "price": "1649320543"
+   },
+   {
+    "bar": 11,
+    "side": "buy",
+    "notional_quote_units": "120000000",
+    "qty": "72189252",
+    "price": "1660635010"
+   },
+   {
+    "bar": 12,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "90609295",
+    "price": "1653803822"
+   },
+   {
+    "bar": 13,
+    "side": "sell",
+    "notional_quote_units": "150455652",
+    "qty": "89991743",
+    "price": "1673556418"
+   },
+   {
+    "bar": 14,
+    "side": "sell",
+    "notional_quote_units": "150183848",
+    "qty": "90321216",
+    "price": "1664439322"
+   },
+   {
+    "bar": 15,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "2958055",
+    "price": "1688609346"
+   },
+   {
+    "bar": 16,
+    "side": "sell",
+    "notional_quote_units": "150183521",
+    "qty": "86468658",
+    "price": "1738593602"
+   },
+   {
+    "bar": 17,
+    "side": "sell",
+    "notional_quote_units": "9981724",
+    "qty": "5853823",
+    "price": "1706870294"
+   },
+   {
+    "bar": 18,
+    "side": "sell",
+    "notional_quote_units": "54992899",
+    "qty": "32870466",
+    "price": "1674693253"
+   },
+   {
+    "bar": 21,
+    "side": "buy",
+    "notional_quote_units": "95000000",
+    "qty": "59527042",
+    "price": "1594317408"
+   },
+   {
+    "bar": 22,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "94280705",
+    "price": "1589402620"
+   },
+   {
+    "bar": 23,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "94425796",
+    "price": "1586960403"
+   },
+   {
+    "bar": 24,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "94948829",
+    "price": "1578218515"
+   },
+   {
+    "bar": 25,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "96506951",
+    "price": "1552737884"
+   },
+   {
+    "bar": 26,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "96798372",
+    "price": "1548063224"
+   },
+   {
+    "bar": 27,
+    "side": "buy",
+    "notional_quote_units": "70000000",
+    "qty": "44018648",
+    "price": "1588644872"
+   },
+   {
+    "bar": 28,
+    "side": "sell",
+    "notional_quote_units": "149996042",
+    "qty": "91498378",
+    "price": "1640971054"
+   },
+   {
+    "bar": 29,
+    "side": "sell",
+    "notional_quote_units": "150664819",
+    "qty": "90372849",
+    "price": "1668815774"
+   },
+   {
+    "bar": 30,
+    "side": "sell",
+    "notional_quote_units": "49833306",
+    "qty": "30316990",
+    "price": "1645387317"
+   },
+   {
+    "bar": 31,
+    "side": "sell",
+    "notional_quote_units": "150089974",
+    "qty": "91518505",
+    "price": "1641637559"
+   },
+   {
+    "bar": 32,
+    "side": "sell",
+    "notional_quote_units": "74956696",
+    "qty": "46412445",
+    "price": "1616629512"
+   },
+   {
+    "bar": 33,
+    "side": "sell",
+    "notional_quote_units": "34875598",
+    "qty": "21538865",
+    "price": "1620814717"
+   },
+   {
+    "bar": 34,
+    "side": "sell",
+    "notional_quote_units": "109951345",
+    "qty": "68097189",
+    "price": "1616240103"
+   },
+   {
+    "bar": 36,
+    "side": "buy",
+    "notional_quote_units": "145000000",
+    "qty": "90690421",
+    "price": "1597246965"
+   },
+   {
+    "bar": 37,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "93782142",
+    "price": "1597852169"
+   },
+   {
+    "bar": 38,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "94332429",
+    "price": "1588531116"
+   },
+   {
+    "bar": 39,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "94067720",
+    "price": "1593001286"
+   },
+   {
+    "bar": 40,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "93425418",
+    "price": "1603953209"
+   },
+   {
+    "bar": 41,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "93249297",
+    "price": "1606982620"
+   },
+   {
+    "bar": 42,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "93651887",
+    "price": "1600074526"
+   },
+   {
+    "bar": 43,
+    "side": "buy",
+    "notional_quote_units": "30000000",
+    "qty": "18871820",
+    "price": "1588082123"
+   },
+   {
+    "bar": 44,
+    "side": "buy",
+    "notional_quote_units": "115000000",
+    "qty": "71587965",
+    "price": "1604808842"
+   },
+   {
+    "bar": 45,
+    "side": "sell",
+    "notional_quote_units": "35056987",
+    "qty": "21733598",
+    "price": "1614646611"
+   },
+   {
+    "bar": 46,
+    "side": "buy",
+    "notional_quote_units": "25000000",
+    "qty": "15393252",
+    "price": "1622464133"
+   },
+   {
+    "bar": 49,
+    "side": "sell",
+    "notional_quote_units": "119825348",
+    "qty": "73212843",
+    "price": "1638309480"
+   },
+   {
+    "bar": 54,
+    "side": "sell",
+    "notional_quote_units": "149971597",
+    "qty": "91580358",
+    "price": "1639234910"
+   },
+   {
+    "bar": 56,
+    "side": "sell",
+    "notional_quote_units": "149955160",
+    "qty": "91450870",
+    "price": "1641376041"
+   },
+   {
+    "bar": 57,
+    "side": "sell",
+    "notional_quote_units": "150091881",
+    "qty": "91462812",
+    "price": "1642658055"
+   },
+   {
+    "bar": 60,
+    "side": "sell",
+    "notional_quote_units": "9984972",
+    "qty": "6048368",
+    "price": "1652506581"
+   },
+   {
+    "bar": 64,
+    "side": "sell",
+    "notional_quote_units": "150218957",
+    "qty": "91164560",
+    "price": "1649427449"
+   },
+   {
+    "bar": 66,
+    "side": "sell",
+    "notional_quote_units": "29954734",
+    "qty": "18192148",
+    "price": "1648223166"
+   },
+   {
+    "bar": 67,
+    "side": "sell",
+    "notional_quote_units": "9984972",
+    "qty": "6082861",
+    "price": "1643135882"
+   },
+   {
+    "bar": 70,
+    "side": "sell",
+    "notional_quote_units": "150229040",
+    "qty": "91834984",
+    "price": "1637496021"
+   },
+   {
+    "bar": 71,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "3057967",
+    "price": "1633438012"
+   },
+   {
+    "bar": 72,
+    "side": "sell",
+    "notional_quote_units": "149905837",
+    "qty": "91522271",
+    "price": "1639556058"
+   },
+   {
+    "bar": 73,
+    "side": "sell",
+    "notional_quote_units": "69893464",
+    "qty": "42677628",
+    "price": "1639346705"
+   },
+   {
+    "bar": 74,
+    "side": "sell",
+    "notional_quote_units": "69893459",
+    "qty": "42743701",
+    "price": "1636812496"
+   },
+   {
+    "bar": 84,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "3089677",
+    "price": "1616673749"
+   },
+   {
+    "bar": 85,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "93267698",
+    "price": "1606665565"
+   },
+   {
+    "bar": 86,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "93358016",
+    "price": "1605111227"
+   },
+   {
+    "bar": 87,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "3095802",
+    "price": "1613474871"
+   },
+   {
+    "bar": 88,
+    "side": "sell",
+    "notional_quote_units": "149977491",
+    "qty": "92670934",
+    "price": "1620007625"
+   },
+   {
+    "bar": 89,
+    "side": "sell",
+    "notional_quote_units": "94854619",
+    "qty": "58585237",
+    "price": "1620708122"
+   },
+   {
+    "bar": 95,
+    "side": "buy",
+    "notional_quote_units": "100000000",
+    "qty": "61933242",
+    "price": "1613027126"
+   },
+   {
+    "bar": 96,
+    "side": "sell",
+    "notional_quote_units": "150096411",
+    "qty": "92489883",
+    "price": "1624465869"
+   },
+   {
+    "bar": 99,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "3083312",
+    "price": "1620011189"
+   },
+   {
+    "bar": 100,
+    "side": "sell",
+    "notional_quote_units": "44918677",
+    "qty": "27622543",
+    "price": "1627787891"
+   },
+   {
+    "bar": 101,
+    "side": "sell",
+    "notional_quote_units": "149767771",
+    "qty": "92613460",
+    "price": "1618746234"
+   },
+   {
+    "bar": 104,
+    "side": "sell",
+    "notional_quote_units": "150014030",
+    "qty": "94114497",
+    "price": "1595547978"
+   },
+   {
+    "bar": 110,
+    "side": "buy",
+    "notional_quote_units": "80000000",
+    "qty": "50330100",
+    "price": "1587916554"
+   },
+   {
+    "bar": 111,
+    "side": "sell",
+    "notional_quote_units": "150023249",
+    "qty": "94934212",
+    "price": "1581868333"
+   },
+   {
+    "bar": 112,
+    "side": "buy",
+    "notional_quote_units": "95000000",
+    "qty": "61081666",
+    "price": "1553739544"
+   },
+   {
+    "bar": 113,
+    "side": "buy",
+    "notional_quote_units": "35000000",
+    "qty": "22391664",
+    "price": "1561518578"
+   },
+   {
+    "bar": 114,
+    "side": "sell",
+    "notional_quote_units": "130129709",
+    "qty": "84892059",
+    "price": "1534418783"
+   },
+   {
+    "bar": 115,
+    "side": "buy",
+    "notional_quote_units": "140000000",
+    "qty": "90644129",
+    "price": "1542957072"
+   },
+   {
+    "bar": 116,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "97852357",
+    "price": "1531388758"
+   },
+   {
+    "bar": 117,
+    "side": "buy",
+    "notional_quote_units": "80000000",
+    "qty": "52259503",
+    "price": "1529291232"
+   },
+   {
+    "bar": 118,
+    "side": "sell",
+    "notional_quote_units": "129986312",
+    "qty": "84452552",
+    "price": "1540704536"
+   },
+   {
+    "bar": 122,
+    "side": "buy",
+    "notional_quote_units": "35000000",
+    "qty": "22827299",
+    "price": "1531718652"
+   },
+   {
+    "bar": 123,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "99069245",
+    "price": "1512578395"
+   },
+   {
+    "bar": 124,
+    "side": "buy",
+    "notional_quote_units": "145000000",
+    "qty": "95505091",
+    "price": "1516725413"
+   },
+   {
+    "bar": 125,
+    "side": "buy",
+    "notional_quote_units": "50000000",
+    "qty": "32798193",
+    "price": "1522949720"
+   },
+   {
+    "bar": 126,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "98830917",
+    "price": "1516225927"
+   },
+   {
+    "bar": 127,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "98689798",
+    "price": "1518394019"
+   },
+   {
+    "bar": 128,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "99053683",
+    "price": "1512816026"
+   },
+   {
+    "bar": 129,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "3312849",
+    "price": "1507765591"
+   },
+   {
+    "bar": 131,
+    "side": "buy",
+    "notional_quote_units": "25000000",
+    "qty": "16395298",
+    "price": "1523302530"
+   },
+   {
+    "bar": 132,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "3270359",
+    "price": "1527355085"
+   },
+   {
+    "bar": 133,
+    "side": "sell",
+    "notional_quote_units": "79722391",
+    "qty": "51601026",
+    "price": "1546523406"
+   },
+   {
+    "bar": 134,
+    "side": "sell",
+    "notional_quote_units": "149795497",
+    "qty": "96854548",
+    "price": "1548150775"
+   },
+   {
+    "bar": 135,
+    "side": "sell",
+    "notional_quote_units": "149763900",
+    "qty": "96812489",
+    "price": "1548496645"
+   }
+  ]
+ },
+ "SOL": {
+  "ceiling_micro_usdc": "155018169",
+  "trades": 89,
+  "schedule": [
+   {
+    "bar": 1,
+    "side": "buy",
+    "notional_quote_units": "125000000",
+    "qty": "1225083570",
+    "price": "1019318216"
+   },
+   {
+    "bar": 2,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1501198330",
+    "price": "998202549"
+   },
+   {
+    "bar": 3,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1500440102",
+    "price": "998706978"
+   },
+   {
+    "bar": 4,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1502502825",
+    "price": "997335895"
+   },
+   {
+    "bar": 5,
+    "side": "buy",
+    "notional_quote_units": "50000000",
+    "qty": "499376907",
+    "price": "1000246493"
+   },
+   {
+    "bar": 6,
+    "side": "sell",
+    "notional_quote_units": "44933938",
+    "qty": "448302838",
+    "price": "1003315481"
+   },
+   {
+    "bar": 8,
+    "side": "buy",
+    "notional_quote_units": "135000000",
+    "qty": "1350143161",
+    "price": "998894072"
+   },
+   {
+    "bar": 9,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1497298747",
+    "price": "1000802280"
+   },
+   {
+    "bar": 10,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "49840500",
+    "price": "1002196998"
+   },
+   {
+    "bar": 13,
+    "side": "sell",
+    "notional_quote_units": "149939887",
+    "qty": "1494897015",
+    "price": "1004015502"
+   },
+   {
+    "bar": 14,
+    "side": "sell",
+    "notional_quote_units": "149825215",
+    "qty": "1492674243",
+    "price": "1004741607"
+   },
+   {
+    "bar": 15,
+    "side": "sell",
+    "notional_quote_units": "149825201",
+    "qty": "1477754731",
+    "price": "1014885449"
+   },
+   {
+    "bar": 16,
+    "side": "sell",
+    "notional_quote_units": "149806628",
+    "qty": "1464893913",
+    "price": "1023668569"
+   },
+   {
+    "bar": 17,
+    "side": "sell",
+    "notional_quote_units": "89871118",
+    "qty": "883281029",
+    "price": "1018487639"
+   },
+   {
+    "bar": 21,
+    "side": "buy",
+    "notional_quote_units": "60000000",
+    "qty": "623381682",
+    "price": "961529696"
+   },
+   {
+    "bar": 22,
+    "side": "buy",
+    "notional_quote_units": "105000000",
+    "qty": "1075964416",
+    "price": "974892835"
+   },
+   {
+    "bar": 23,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1546220894",
+    "price": "969137078"
+   },
+   {
+    "bar": 24,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1569022279",
+    "price": "955053360"
+   },
+   {
+    "bar": 25,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1583444979",
+    "price": "946354322"
+   },
+   {
+    "bar": 26,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1597631516",
+    "price": "937950951"
+   },
+   {
+    "bar": 27,
+    "side": "buy",
+    "notional_quote_units": "110000000",
+    "qty": "1151191706",
+    "price": "954576022"
+   },
+   {
+    "bar": 28,
+    "side": "sell",
+    "notional_quote_units": "149899950",
+    "qty": "1550423390",
+    "price": "967800166"
+   },
+   {
+    "bar": 29,
+    "side": "sell",
+    "notional_quote_units": "150026862",
+    "qty": "1546261261",
+    "price": "971226816"
+   },
+   {
+    "bar": 31,
+    "side": "sell",
+    "notional_quote_units": "149808698",
+    "qty": "1531206913",
+    "price": "979349402"
+   },
+   {
+    "bar": 32,
+    "side": "sell",
+    "notional_quote_units": "54917361",
+    "qty": "566526999",
+    "price": "970339177"
+   },
+   {
+    "bar": 35,
+    "side": "sell",
+    "notional_quote_units": "150030280",
+    "qty": "1548426840",
+    "price": "969890586"
+   },
+   {
+    "bar": 36,
+    "side": "sell",
+    "notional_quote_units": "149809877",
+    "qty": "1555803907",
+    "price": "963873638"
+   },
+   {
+    "bar": 37,
+    "side": "sell",
+    "notional_quote_units": "149804767",
+    "qty": "1554880691",
+    "price": "964413047"
+   },
+   {
+    "bar": 38,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1577439629",
+    "price": "949957115"
+   },
+   {
+    "bar": 39,
+    "side": "sell",
+    "notional_quote_units": "70045724",
+    "qty": "740860114",
+    "price": "946411332"
+   },
+   {
+    "bar": 40,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1585140101",
+    "price": "945342307"
+   },
+   {
+    "bar": 41,
+    "side": "sell",
+    "notional_quote_units": "150222711",
+    "qty": "1582322664",
+    "price": "950331361"
+   },
+   {
+    "bar": 42,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1589051456",
+    "price": "943015403"
+   },
+   {
+    "bar": 43,
+    "side": "buy",
+    "notional_quote_units": "145000000",
+    "qty": "1537782479",
+    "price": "941973276"
+   },
+   {
+    "bar": 44,
+    "side": "buy",
+    "notional_quote_units": "80000000",
+    "qty": "843881681",
+    "price": "947052197"
+   },
+   {
+    "bar": 47,
+    "side": "buy",
+    "notional_quote_units": "30000000",
+    "qty": "313603749",
+    "price": "955664595"
+   },
+   {
+    "bar": 48,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1559393456",
+    "price": "960950550"
+   },
+   {
+    "bar": 50,
+    "side": "sell",
+    "notional_quote_units": "144632944",
+    "qty": "1498422289",
+    "price": "966201076"
+   },
+   {
+    "bar": 51,
+    "side": "sell",
+    "notional_quote_units": "149801542",
+    "qty": "1551090073",
+    "price": "966749106"
+   },
+   {
+    "bar": 52,
+    "side": "sell",
+    "notional_quote_units": "94791889",
+    "qty": "987086738",
+    "price": "961281038"
+   },
+   {
+    "bar": 56,
+    "side": "buy",
+    "notional_quote_units": "40000000",
+    "qty": "417678881",
+    "price": "956715835"
+   },
+   {
+    "bar": 57,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1571060444",
+    "price": "953814352"
+   },
+   {
+    "bar": 58,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "52407510",
+    "price": "953107662"
+   },
+   {
+    "bar": 59,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "52194593",
+    "price": "956995677"
+   },
+   {
+    "bar": 63,
+    "side": "buy",
+    "notional_quote_units": "55000000",
+    "qty": "574421574",
+    "price": "956527444"
+   },
+   {
+    "bar": 64,
+    "side": "sell",
+    "notional_quote_units": "150304633",
+    "qty": "1569136757",
+    "price": "958839879"
+   },
+   {
+    "bar": 69,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1568044120",
+    "price": "955649130"
+   },
+   {
+    "bar": 70,
+    "side": "sell",
+    "notional_quote_units": "150066430",
+    "qty": "1569562457",
+    "price": "957060657"
+   },
+   {
+    "bar": 71,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1571279750",
+    "price": "953681227"
+   },
+   {
+    "bar": 72,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1570703224",
+    "price": "954031275"
+   },
+   {
+    "bar": 75,
+    "side": "buy",
+    "notional_quote_units": "50000000",
+    "qty": "523264252",
+    "price": "954584606"
+   },
+   {
+    "bar": 76,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1567951413",
+    "price": "955705634"
+   },
+   {
+    "bar": 77,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1570408838",
+    "price": "954210116"
+   },
+   {
+    "bar": 79,
+    "side": "sell",
+    "notional_quote_units": "149783100",
+    "qty": "1569449614",
+    "price": "955322381"
+   },
+   {
+    "bar": 80,
+    "side": "sell",
+    "notional_quote_units": "34943182",
+    "qty": "366526221",
+    "price": "954315385"
+   },
+   {
+    "bar": 81,
+    "side": "sell",
+    "notional_quote_units": "149783870",
+    "qty": "1570046473",
+    "price": "954964119"
+   },
+   {
+    "bar": 82,
+    "side": "sell",
+    "notional_quote_units": "149767339",
+    "qty": "1572753763",
+    "price": "953215059"
+   },
+   {
+    "bar": 83,
+    "side": "sell",
+    "notional_quote_units": "149810244",
+    "qty": "1572466306",
+    "price": "953662439"
+   },
+   {
+    "bar": 84,
+    "side": "sell",
+    "notional_quote_units": "149758591",
+    "qty": "1573435051",
+    "price": "952746671"
+   },
+   {
+    "bar": 89,
+    "side": "sell",
+    "notional_quote_units": "39943173",
+    "qty": "422786316",
+    "price": "945706039"
+   },
+   {
+    "bar": 94,
+    "side": "sell",
+    "notional_quote_units": "54934676",
+    "qty": "582585603",
+    "price": "943889895"
+   },
+   {
+    "bar": 95,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1598495203",
+    "price": "937444164"
+   },
+   {
+    "bar": 96,
+    "side": "buy",
+    "notional_quote_units": "80000000",
+    "qty": "845814851",
+    "price": "944887641"
+   },
+   {
+    "bar": 97,
+    "side": "buy",
+    "notional_quote_units": "90000000",
+    "qty": "956712402",
+    "price": "939780855"
+   },
+   {
+    "bar": 98,
+    "side": "sell",
+    "notional_quote_units": "94805748",
+    "qty": "999811042",
+    "price": "949185852"
+   },
+   {
+    "bar": 99,
+    "side": "sell",
+    "notional_quote_units": "149771780",
+    "qty": "1580816264",
+    "price": "948381578"
+   },
+   {
+    "bar": 100,
+    "side": "sell",
+    "notional_quote_units": "149767084",
+    "qty": "1568576487",
+    "price": "955751946"
+   },
+   {
+    "bar": 102,
+    "side": "buy",
+    "notional_quote_units": "20000000",
+    "qty": "210498887",
+    "price": "949173661"
+   },
+   {
+    "bar": 103,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1587390415",
+    "price": "944002172"
+   },
+   {
+    "bar": 104,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "52966587",
+    "price": "943047353"
+   },
+   {
+    "bar": 106,
+    "side": "buy",
+    "notional_quote_units": "75000000",
+    "qty": "794522777",
+    "price": "943018905"
+   },
+   {
+    "bar": 107,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1592829730",
+    "price": "940778522"
+   },
+   {
+    "bar": 108,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1593954236",
+    "price": "940114820"
+   },
+   {
+    "bar": 110,
+    "side": "sell",
+    "notional_quote_units": "94781012",
+    "qty": "1006081208",
+    "price": "943024154"
+   },
+   {
+    "bar": 111,
+    "side": "sell",
+    "notional_quote_units": "149789482",
+    "qty": "1592573567",
+    "price": "941491340"
+   },
+   {
+    "bar": 116,
+    "side": "sell",
+    "notional_quote_units": "150581668",
+    "qty": "1646137884",
+    "price": "915672998"
+   },
+   {
+    "bar": 117,
+    "side": "buy",
+    "notional_quote_units": "110000000",
+    "qty": "1201252701",
+    "price": "914795029"
+   },
+   {
+    "bar": 118,
+    "side": "sell",
+    "notional_quote_units": "150071966",
+    "qty": "1632008179",
+    "price": "920474491"
+   },
+   {
+    "bar": 119,
+    "side": "buy",
+    "notional_quote_units": "55000000",
+    "qty": "598203316",
+    "price": "918500424"
+   },
+   {
+    "bar": 120,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "54422360",
+    "price": "917821262"
+   },
+   {
+    "bar": 123,
+    "side": "buy",
+    "notional_quote_units": "105000000",
+    "qty": "1142025027",
+    "price": "918500011"
+   },
+   {
+    "bar": 124,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "54341619",
+    "price": "919184969"
+   },
+   {
+    "bar": 125,
+    "side": "sell",
+    "notional_quote_units": "89819802",
+    "qty": "975073217",
+    "price": "922081651"
+   },
+   {
+    "bar": 129,
+    "side": "buy",
+    "notional_quote_units": "145000000",
+    "qty": "1579957160",
+    "price": "916828656"
+   },
+   {
+    "bar": 130,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1625172955",
+    "price": "922055708"
+   },
+   {
+    "bar": 131,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "1624520069",
+    "price": "922426277"
+   },
+   {
+    "bar": 132,
+    "side": "buy",
+    "notional_quote_units": "10000000",
+    "qty": "108228753",
+    "price": "923044907"
+   },
+   {
+    "bar": 133,
+    "side": "sell",
+    "notional_quote_units": "149774321",
+    "qty": "1612928178",
+    "price": "929515948"
+   },
+   {
+    "bar": 134,
+    "side": "sell",
+    "notional_quote_units": "149794845",
+    "qty": "1609619078",
+    "price": "931554509"
+   }
+  ]
+ },
+ "WETH": {
+  "ceiling_micro_usdc": "136630655",
+  "trades": 71,
+  "schedule": [
+   {
+    "bar": 1,
+    "side": "buy",
+    "notional_quote_units": "70000000",
+    "qty": "2968359",
+    "price": "2355846676"
+   },
+   {
+    "bar": 2,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6480013",
+    "price": "2312495199"
+   },
+   {
+    "bar": 3,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6495081",
+    "price": "2307130392"
+   },
+   {
+    "bar": 4,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6487294",
+    "price": "2309899798"
+   },
+   {
+    "bar": 5,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6464727",
+    "price": "2317963256"
+   },
+   {
+    "bar": 6,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6444071",
+    "price": "2325393102"
+   },
+   {
+    "bar": 7,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6483675",
+    "price": "2311189152"
+   },
+   {
+    "bar": 8,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6480599",
+    "price": "2312285989"
+   },
+   {
+    "bar": 9,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6473346",
+    "price": "2314876783"
+   },
+   {
+    "bar": 11,
+    "side": "sell",
+    "notional_quote_units": "149747438",
+    "qty": "6454202",
+    "price": "2322476676"
+   },
+   {
+    "bar": 12,
+    "side": "sell",
+    "notional_quote_units": "149781705",
+    "qty": "6456523",
+    "price": "2322173059"
+   },
+   {
+    "bar": 13,
+    "side": "sell",
+    "notional_quote_units": "149928250",
+    "qty": "6470081",
+    "price": "2319574191"
+   },
+   {
+    "bar": 14,
+    "side": "sell",
+    "notional_quote_units": "149817469",
+    "qty": "6459317",
+    "price": "2321722837"
+   },
+   {
+    "bar": 15,
+    "side": "sell",
+    "notional_quote_units": "149942694",
+    "qty": "6418481",
+    "price": "2338447167"
+   },
+   {
+    "bar": 16,
+    "side": "sell",
+    "notional_quote_units": "149723617",
+    "qty": "6346909",
+    "price": "2361361914"
+   },
+   {
+    "bar": 17,
+    "side": "sell",
+    "notional_quote_units": "149693820",
+    "qty": "6370478",
+    "price": "2352157326"
+   },
+   {
+    "bar": 18,
+    "side": "sell",
+    "notional_quote_units": "14962728",
+    "qty": "641754",
+    "price": "2333870428"
+   },
+   {
+    "bar": 19,
+    "side": "sell",
+    "notional_quote_units": "149777853",
+    "qty": "6446289",
+    "price": "2325799875"
+   },
+   {
+    "bar": 25,
+    "side": "buy",
+    "notional_quote_units": "75000000",
+    "qty": "3365657",
+    "price": "2226162255"
+   },
+   {
+    "bar": 26,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6814281",
+    "price": "2199057954"
+   },
+   {
+    "bar": 33,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6718926",
+    "price": "2230266985"
+   },
+   {
+    "bar": 34,
+    "side": "buy",
+    "notional_quote_units": "20000000",
+    "qty": "895980",
+    "price": "2229958638"
+   },
+   {
+    "bar": 35,
+    "side": "sell",
+    "notional_quote_units": "150014781",
+    "qty": "6688618",
+    "price": "2245081811"
+   },
+   {
+    "bar": 37,
+    "side": "buy",
+    "notional_quote_units": "125000000",
+    "qty": "5601693",
+    "price": "2229236667"
+   },
+   {
+    "bar": 38,
+    "side": "sell",
+    "notional_quote_units": "150016278",
+    "qty": "6763567",
+    "price": "2220225593"
+   },
+   {
+    "bar": 39,
+    "side": "buy",
+    "notional_quote_units": "80000000",
+    "qty": "3568082",
+    "price": "2239858365"
+   },
+   {
+    "bar": 40,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6736965",
+    "price": "2224295334"
+   },
+   {
+    "bar": 41,
+    "side": "sell",
+    "notional_quote_units": "150729509",
+    "qty": "6732305",
+    "price": "2241140155"
+   },
+   {
+    "bar": 46,
+    "side": "buy",
+    "notional_quote_units": "140000000",
+    "qty": "6241976",
+    "price": "2240636320"
+   },
+   {
+    "bar": 47,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "223535",
+    "price": "2234539988"
+   },
+   {
+    "bar": 53,
+    "side": "buy",
+    "notional_quote_units": "30000000",
+    "qty": "1337504",
+    "price": "2240739528"
+   },
+   {
+    "bar": 54,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6684291",
+    "price": "2241823180"
+   },
+   {
+    "bar": 55,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6674873",
+    "price": "2244986292"
+   },
+   {
+    "bar": 56,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6673378",
+    "price": "2245489340"
+   },
+   {
+    "bar": 57,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6682977",
+    "price": "2242264016"
+   },
+   {
+    "bar": 59,
+    "side": "sell",
+    "notional_quote_units": "49923238",
+    "qty": "2225092",
+    "price": "2245894208"
+   },
+   {
+    "bar": 61,
+    "side": "sell",
+    "notional_quote_units": "59908248",
+    "qty": "2663908",
+    "price": "2251136974"
+   },
+   {
+    "bar": 62,
+    "side": "sell",
+    "notional_quote_units": "84871117",
+    "qty": "3772307",
+    "price": "2252098629"
+   },
+   {
+    "bar": 64,
+    "side": "sell",
+    "notional_quote_units": "150138295",
+    "qty": "6679605",
+    "price": "2249962146"
+   },
+   {
+    "bar": 67,
+    "side": "buy",
+    "notional_quote_units": "105000000",
+    "qty": "4648868",
+    "price": "2256355337"
+   },
+   {
+    "bar": 68,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6640716",
+    "price": "2256533462"
+   },
+   {
+    "bar": 69,
+    "side": "buy",
+    "notional_quote_units": "20000000",
+    "qty": "886035",
+    "price": "2254989689"
+   },
+   {
+    "bar": 70,
+    "side": "sell",
+    "notional_quote_units": "150333036",
+    "qty": "6667509",
+    "price": "2256967640"
+   },
+   {
+    "bar": 71,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6646226",
+    "price": "2254662865"
+   },
+   {
+    "bar": 72,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6641167",
+    "price": "2256380247"
+   },
+   {
+    "bar": 73,
+    "side": "buy",
+    "notional_quote_units": "90000000",
+    "qty": "3982744",
+    "price": "2257488770"
+   },
+   {
+    "bar": 94,
+    "side": "buy",
+    "notional_quote_units": "15000000",
+    "qty": "661014",
+    "price": "2266968321"
+   },
+   {
+    "bar": 95,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "220935",
+    "price": "2260844520"
+   },
+   {
+    "bar": 96,
+    "side": "sell",
+    "notional_quote_units": "150108186",
+    "qty": "6609052",
+    "price": "2273524939"
+   },
+   {
+    "bar": 97,
+    "side": "sell",
+    "notional_quote_units": "44936692",
+    "qty": "1982915",
+    "price": "2268462061"
+   },
+   {
+    "bar": 98,
+    "side": "sell",
+    "notional_quote_units": "9981469",
+    "qty": "436127",
+    "price": "2290952211"
+   },
+   {
+    "bar": 99,
+    "side": "sell",
+    "notional_quote_units": "149771212",
+    "qty": "6541927",
+    "price": "2291696844"
+   },
+   {
+    "bar": 100,
+    "side": "sell",
+    "notional_quote_units": "149805540",
+    "qty": "6494090",
+    "price": "2309107153"
+   },
+   {
+    "bar": 102,
+    "side": "sell",
+    "notional_quote_units": "149841893",
+    "qty": "6547416",
+    "price": "2290856205"
+   },
+   {
+    "bar": 103,
+    "side": "sell",
+    "notional_quote_units": "124774968",
+    "qty": "5471968",
+    "price": "2282540177"
+   },
+   {
+    "bar": 104,
+    "side": "sell",
+    "notional_quote_units": "149903501",
+    "qty": "6568640",
+    "price": "2284393047"
+   },
+   {
+    "bar": 106,
+    "side": "sell",
+    "notional_quote_units": "9985551",
+    "qty": "436853",
+    "price": "2288080252"
+   },
+   {
+    "bar": 111,
+    "side": "sell",
+    "notional_quote_units": "149806293",
+    "qty": "6562050",
+    "price": "2285204328"
+   },
+   {
+    "bar": 114,
+    "side": "buy",
+    "notional_quote_units": "55000000",
+    "qty": "2435159",
+    "price": "2256320068"
+   },
+   {
+    "bar": 115,
+    "side": "buy",
+    "notional_quote_units": "20000000",
+    "qty": "885730",
+    "price": "2255764853"
+   },
+   {
+    "bar": 116,
+    "side": "sell",
+    "notional_quote_units": "150166780",
+    "qty": "6687434",
+    "price": "2247754492"
+   },
+   {
+    "bar": 117,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6669720",
+    "price": "2246720954"
+   },
+   {
+    "bar": 118,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6646238",
+    "price": "2254658689"
+   },
+   {
+    "bar": 119,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6654935",
+    "price": "2251712163"
+   },
+   {
+    "bar": 120,
+    "side": "buy",
+    "notional_quote_units": "60000000",
+    "qty": "2666195",
+    "price": "2248146806"
+   },
+   {
+    "bar": 121,
+    "side": "sell",
+    "notional_quote_units": "74871569",
+    "qty": "3325633",
+    "price": "2253601553"
+   },
+   {
+    "bar": 125,
+    "side": "sell",
+    "notional_quote_units": "49921464",
+    "qty": "2215193",
+    "price": "2255850238"
+   },
+   {
+    "bar": 130,
+    "side": "buy",
+    "notional_quote_units": "120000000",
+    "qty": "5296589",
+    "price": "2263343138"
+   },
+   {
+    "bar": 131,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "6610891",
+    "price": "2266713978"
+   },
+   {
+    "bar": 133,
+    "side": "sell",
+    "notional_quote_units": "149882905",
+    "qty": "6583657",
+    "price": "2278869312"
+   },
+   {
+    "bar": 135,
+    "side": "sell",
+    "notional_quote_units": "149740385",
+    "qty": "6558514",
+    "price": "2285430460"
+   }
+  ]
+ },
+ "WIF": {
+  "ceiling_micro_usdc": "286841084",
+  "trades": 93,
+  "schedule": [
+   {
+    "bar": 1,
+    "side": "buy",
+    "notional_quote_units": "85000000",
+    "qty": "462064368",
+    "price": "1837730971"
+   },
+   {
+    "bar": 2,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "840637735",
+    "price": "1782575225"
+   },
+   {
+    "bar": 3,
+    "side": "sell",
+    "notional_quote_units": "150062183",
+    "qty": "843853880",
+    "price": "1780075908"
+   },
+   {
+    "bar": 4,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "842372935",
+    "price": "1778903306"
+   },
+   {
+    "bar": 5,
+    "side": "buy",
+    "notional_quote_units": "15000000",
+    "qty": "83761315",
+    "price": "1789012019"
+   },
+   {
+    "bar": 6,
+    "side": "sell",
+    "notional_quote_units": "14974961",
+    "qty": "83104718",
+    "price": "1803742595"
+   },
+   {
+    "bar": 7,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "838289199",
+    "price": "1787569256"
+   },
+   {
+    "bar": 8,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "842859290",
+    "price": "1777876825"
+   },
+   {
+    "bar": 9,
+    "side": "sell",
+    "notional_quote_units": "85013622",
+    "qty": "477971245",
+    "price": "1780415078"
+   },
+   {
+    "bar": 12,
+    "side": "buy",
+    "notional_quote_units": "90000000",
+    "qty": "499312583",
+    "price": "1800675627"
+   },
+   {
+    "bar": 13,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "27653904",
+    "price": "1806254913"
+   },
+   {
+    "bar": 14,
+    "side": "sell",
+    "notional_quote_units": "149816843",
+    "qty": "828074264",
+    "price": "1811030931"
+   },
+   {
+    "bar": 15,
+    "side": "sell",
+    "notional_quote_units": "149793043",
+    "qty": "819509976",
+    "price": "1829666396"
+   },
+   {
+    "bar": 16,
+    "side": "sell",
+    "notional_quote_units": "149840438",
+    "qty": "806267689",
+    "price": "1860305599"
+   },
+   {
+    "bar": 17,
+    "side": "sell",
+    "notional_quote_units": "79883174",
+    "qty": "434246646",
+    "price": "1841422128"
+   },
+   {
+    "bar": 18,
+    "side": "sell",
+    "notional_quote_units": "9985030",
+    "qty": "55263197",
+    "price": "1808622570"
+   },
+   {
+    "bar": 21,
+    "side": "buy",
+    "notional_quote_units": "115000000",
+    "qty": "684898835",
+    "price": "1677401013"
+   },
+   {
+    "bar": 22,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "887849504",
+    "price": "1687786041"
+   },
+   {
+    "bar": 23,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "890569413",
+    "price": "1682631334"
+   },
+   {
+    "bar": 24,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "901965309",
+    "price": "1661372100"
+   },
+   {
+    "bar": 25,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "917525237",
+    "price": "1633197583"
+   },
+   {
+    "bar": 26,
+    "side": "buy",
+    "notional_quote_units": "110000000",
+    "qty": "672345941",
+    "price": "1634426465"
+   },
+   {
+    "bar": 27,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "903135031",
+    "price": "1659220324"
+   },
+   {
+    "bar": 28,
+    "side": "buy",
+    "notional_quote_units": "145000000",
+    "qty": "859656214",
+    "price": "1685034058"
+   },
+   {
+    "bar": 29,
+    "side": "sell",
+    "notional_quote_units": "150237288",
+    "qty": "883996561",
+    "price": "1701224682"
+   },
+   {
+    "bar": 31,
+    "side": "buy",
+    "notional_quote_units": "125000000",
+    "qty": "723164514",
+    "price": "1726785503"
+   },
+   {
+    "bar": 32,
+    "side": "buy",
+    "notional_quote_units": "140000000",
+    "qty": "816496436",
+    "price": "1712928481"
+   },
+   {
+    "bar": 33,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "874350622",
+    "price": "1713843351"
+   },
+   {
+    "bar": 34,
+    "side": "buy",
+    "notional_quote_units": "25000000",
+    "qty": "145945357",
+    "price": "1711256898"
+   },
+   {
+    "bar": 35,
+    "side": "sell",
+    "notional_quote_units": "150689610",
+    "qty": "861869469",
+    "price": "1750154251"
+   },
+   {
+    "bar": 36,
+    "side": "sell",
+    "notional_quote_units": "109672427",
+    "qty": "631977719",
+    "price": "1737121531"
+   },
+   {
+    "bar": 37,
+    "side": "sell",
+    "notional_quote_units": "149796055",
+    "qty": "861274374",
+    "price": "1740978329"
+   },
+   {
+    "bar": 38,
+    "side": "buy",
+    "notional_quote_units": "135000000",
+    "qty": "780320621",
+    "price": "1728328027"
+   },
+   {
+    "bar": 39,
+    "side": "sell",
+    "notional_quote_units": "150258752",
+    "qty": "861249229",
+    "price": "1746406933"
+   },
+   {
+    "bar": 40,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "856853468",
+    "price": "1748840444"
+   },
+   {
+    "bar": 41,
+    "side": "sell",
+    "notional_quote_units": "150435748",
+    "qty": "862952470",
+    "price": "1745013093"
+   },
+   {
+    "bar": 42,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "865729639",
+    "price": "1730909895"
+   },
+   {
+    "bar": 43,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "868444503",
+    "price": "1725498860"
+   },
+   {
+    "bar": 44,
+    "side": "buy",
+    "notional_quote_units": "135000000",
+    "qty": "770812384",
+    "price": "1749647550"
+   },
+   {
+    "bar": 45,
+    "side": "sell",
+    "notional_quote_units": "125487156",
+    "qty": "715994920",
+    "price": "1754380739"
+   },
+   {
+    "bar": 46,
+    "side": "sell",
+    "notional_quote_units": "149880019",
+    "qty": "845740709",
+    "price": "1773948555"
+   },
+   {
+    "bar": 47,
+    "side": "sell",
+    "notional_quote_units": "39900727",
+    "qty": "224117140",
+    "price": "1782133588"
+   },
+   {
+    "bar": 49,
+    "side": "sell",
+    "notional_quote_units": "119837346",
+    "qty": "677565676",
+    "price": "1770415894"
+   },
+   {
+    "bar": 51,
+    "side": "sell",
+    "notional_quote_units": "119836874",
+    "qty": "680792246",
+    "price": "1762018180"
+   },
+   {
+    "bar": 55,
+    "side": "sell",
+    "notional_quote_units": "44918587",
+    "qty": "256659814",
+    "price": "1751873437"
+   },
+   {
+    "bar": 56,
+    "side": "sell",
+    "notional_quote_units": "149917902",
+    "qty": "855524490",
+    "price": "1754104902"
+   },
+   {
+    "bar": 57,
+    "side": "sell",
+    "notional_quote_units": "149770719",
+    "qty": "852276392",
+    "price": "1759061288"
+   },
+   {
+    "bar": 60,
+    "side": "buy",
+    "notional_quote_units": "90000000",
+    "qty": "513688913",
+    "price": "1750281107"
+   },
+   {
+    "bar": 61,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "851391703",
+    "price": "1760059434"
+   },
+   {
+    "bar": 62,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "850784727",
+    "price": "1761315115"
+   },
+   {
+    "bar": 63,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "849282174",
+    "price": "1764431240"
+   },
+   {
+    "bar": 64,
+    "side": "sell",
+    "notional_quote_units": "150919878",
+    "qty": "850109748",
+    "price": "1777075845"
+   },
+   {
+    "bar": 65,
+    "side": "sell",
+    "notional_quote_units": "134625518",
+    "qty": "759735220",
+    "price": "1773779554"
+   },
+   {
+    "bar": 67,
+    "side": "sell",
+    "notional_quote_units": "19986525",
+    "qty": "113705974",
+    "price": "1759497005"
+   },
+   {
+    "bar": 70,
+    "side": "sell",
+    "notional_quote_units": "150041301",
+    "qty": "852947373",
+    "price": "1760852997"
+   },
+   {
+    "bar": 72,
+    "side": "buy",
+    "notional_quote_units": "50000000",
+    "qty": "283718145",
+    "price": "1760550069"
+   },
+   {
+    "bar": 73,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "850724537",
+    "price": "1761439731"
+   },
+   {
+    "bar": 74,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "848224204",
+    "price": "1766631974"
+   },
+   {
+    "bar": 75,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "849819842",
+    "price": "1763314912"
+   },
+   {
+    "bar": 76,
+    "side": "buy",
+    "notional_quote_units": "5000000",
+    "qty": "28229838",
+    "price": "1769404390"
+   },
+   {
+    "bar": 77,
+    "side": "sell",
+    "notional_quote_units": "149738028",
+    "qty": "843409551",
+    "price": "1777166456"
+   },
+   {
+    "bar": 78,
+    "side": "sell",
+    "notional_quote_units": "144880017",
+    "qty": "817069428",
+    "price": "1774941500"
+   },
+   {
+    "bar": 81,
+    "side": "sell",
+    "notional_quote_units": "119738379",
+    "qty": "672578381",
+    "price": "1782070936"
+   },
+   {
+    "bar": 82,
+    "side": "sell",
+    "notional_quote_units": "9986718",
+    "qty": "56204909",
+    "price": "1778619639"
+   },
+   {
+    "bar": 83,
+    "side": "sell",
+    "notional_quote_units": "84890240",
+    "qty": "475801052",
+    "price": "1785940074"
+   },
+   {
+    "bar": 84,
+    "side": "sell",
+    "notional_quote_units": "149749956",
+    "qty": "837036145",
+    "price": "1790840907"
+   },
+   {
+    "bar": 86,
+    "side": "sell",
+    "notional_quote_units": "119794642",
+    "qty": "669784016",
+    "price": "1790346664"
+   },
+   {
+    "bar": 87,
+    "side": "sell",
+    "notional_quote_units": "149650995",
+    "qty": "833350888",
+    "price": "1797571690"
+   },
+   {
+    "bar": 88,
+    "side": "sell",
+    "notional_quote_units": "4982864",
+    "qty": "27951252",
+    "price": "1784482579"
+   },
+   {
+    "bar": 96,
+    "side": "sell",
+    "notional_quote_units": "110005946",
+    "qty": "620919149",
+    "price": "1773436430"
+   },
+   {
+    "bar": 98,
+    "side": "buy",
+    "notional_quote_units": "65000000",
+    "qty": "367397273",
+    "price": "1767432823"
+   },
+   {
+    "bar": 99,
+    "side": "buy",
+    "notional_quote_units": "15000000",
+    "qty": "85303424",
+    "price": "1756670389"
+   },
+   {
+    "bar": 100,
+    "side": "sell",
+    "notional_quote_units": "129791035",
+    "qty": "735315161",
+    "price": "1766874436"
+   },
+   {
+    "bar": 106,
+    "side": "sell",
+    "notional_quote_units": "84918471",
+    "qty": "489336374",
+    "price": "1737117453"
+   },
+   {
+    "bar": 115,
+    "side": "buy",
+    "notional_quote_units": "55000000",
+    "qty": "322845856",
+    "price": "1701895777"
+   },
+   {
+    "bar": 116,
+    "side": "sell",
+    "notional_quote_units": "150572505",
+    "qty": "891515121",
+    "price": "1690641310"
+   },
+   {
+    "bar": 117,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "892790055",
+    "price": "1678446114"
+   },
+   {
+    "bar": 118,
+    "side": "sell",
+    "notional_quote_units": "150099756",
+    "qty": "882573648",
+    "price": "1702407582"
+   },
+   {
+    "bar": 121,
+    "side": "buy",
+    "notional_quote_units": "50000000",
+    "qty": "294772416",
+    "price": "1694527613"
+   },
+   {
+    "bar": 122,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "888061332",
+    "price": "1687383455"
+   },
+   {
+    "bar": 123,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "894396433",
+    "price": "1675431547"
+   },
+   {
+    "bar": 124,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "893955765",
+    "price": "1676257437"
+   },
+   {
+    "bar": 125,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "888925114",
+    "price": "1685743799"
+   },
+   {
+    "bar": 126,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "892271310",
+    "price": "1679421922"
+   },
+   {
+    "bar": 127,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "896266842",
+    "price": "1671935108"
+   },
+   {
+    "bar": 128,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "893399810",
+    "price": "1677300558"
+   },
+   {
+    "bar": 129,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "894163772",
+    "price": "1675867493"
+   },
+   {
+    "bar": 130,
+    "side": "buy",
+    "notional_quote_units": "150000000",
+    "qty": "888297578",
+    "price": "1686934689"
+   },
+   {
+    "bar": 131,
+    "side": "sell",
+    "notional_quote_units": "150152688",
+    "qty": "887824771",
+    "price": "1692935319"
+   },
+   {
+    "bar": 132,
+    "side": "buy",
+    "notional_quote_units": "15000000",
+    "qty": "87760851",
+    "price": "1707481158"
+   },
+   {
+    "bar": 133,
+    "side": "sell",
+    "notional_quote_units": "149765421",
+    "qty": "867801164",
+    "price": "1727530960"
+   },
+   {
+    "bar": 134,
+    "side": "sell",
+    "notional_quote_units": "149668489",
+    "qty": "865171096",
+    "price": "1731661051"
+   },
+   {
+    "bar": 135,
+    "side": "sell",
+    "notional_quote_units": "149740652",
+    "qty": "862643691",
+    "price": "1737571899"
+   }
+  ]
+ },
+ "_total": {
+  "ceiling_micro_usdc": "1476126557",
+  "budget_per_symbol_micro_usdc": "1428000000"
+ }
+}
