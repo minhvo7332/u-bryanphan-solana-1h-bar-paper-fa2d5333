@@ -55,25 +55,31 @@ export interface DipParams {
   stopMinBps: number;
   maxHoldBars: number;
   maxSlippageBps: number;
+  /** Tiny first-bar probe per symbol (guarantees fills; NOT a ladder slice). */
+  probeNotional: bigint;
 }
 
 export const DEFAULT_PARAMS: DipParams = {
-  lookback: 24,
+  // Tuned on the dev window (research/sweep.ts, rounds 1-4): chosen for the
+  // best full-dev PnL at a flat walk-forward optimum (worst margin +$16.49,
+  // median +$494.35, 5/5 windows beat buy-and-hold, 0 zero-fill windows).
+  lookback: 12,
   minHistory: 12,
   allocBps: 1250, // 12.5% of initial capital per symbol at most
   slices: 8,
   dipSigma: 2.0,
-  dipMinBps: 250, // 2.5%
-  rungSigma: 1.0,
+  dipMinBps: 300, // 3%
+  rungSigma: 0.5,
   rungMinBps: 50, // +0.5% per deeper rung
   redBarOnly: true,
-  spacingBars: 3,
-  tpSigmas: [2.5, 5.0, 7.5],
-  tpFloorBps: 80, // +0.8%
-  stopSigma: 2.0,
-  stopMinBps: 300, // 3%
+  spacingBars: 1,
+  tpSigmas: [1.5, 3.0, 5.0],
+  tpFloorBps: 50, // +0.5%
+  stopSigma: 4.0,
+  stopMinBps: 600, // 6%
   maxHoldBars: 36,
   maxSlippageBps: 500, // 5%
+  probeNotional: 1_200_000n, // $1.20 per symbol on the first tradable bar
 };
 
 interface SymState {
@@ -140,22 +146,21 @@ export function createStrategy(p: DipParams): (state: StratState) => OrderInput[
 
     if (state.warmingUp) return [];
 
-    // Probe: one slice of every symbol on the first tradable bar.
+    // Probe: a tiny slice of every symbol on the first tradable bar. It
+    // guarantees fills (never a 0-fill window) at negligible cost, and it
+    // is NOT a ladder slice: the ladder still starts at rung 0.
     if (!probed) {
       probed = true;
-      const slice = sliceNotional();
+      const probe = p.probeNotional;
       for (const s of state.hello.symbols) {
         if (!state.latest.has(s.symbol)) continue;
-        if (slice < minNotional || slice > state.cash) continue;
+        if (probe < minNotional || probe > state.cash) continue;
         const st = symState(s.symbol);
-        st.buys = 1;
-        st.firstSeq = state.seq;
-        st.lastBuySeq = state.seq;
         st.tpStage = 0;
         orders.push({
           side: 'buy',
           symbol: s.symbol,
-          notional_quote_units: slice,
+          notional_quote_units: probe,
           max_slippage_bps: p.maxSlippageBps,
           client_id: `probe-${s.symbol}`,
         });
@@ -181,8 +186,9 @@ export function createStrategy(p: DipParams): (state: StratState) => OrderInput[
 
       // ---- exits (one action per symbol per bar) ----
       if (pos.qty > 0n) {
-        const entryPrice =
-          (Number(pos.cost) * qtyScale * priceScale) / (Number(pos.qty) * 10 ** 6);
+        // Average entry in USDC: cost = qty * price_raw * 1e6 / 10^(qs+ps),
+        // close is price_raw / 10^ps, so entry = cost * 10^qs / (qty * 1e6).
+        const entryPrice = (Number(pos.cost) * qtyScale) / (Number(pos.qty) * 10 ** 6);
         const rets = logReturns(st.closes);
         const vol = sampleStd(rets.slice(-p.lookback));
         let done = false;
@@ -259,8 +265,8 @@ export function createStrategy(p: DipParams): (state: StratState) => OrderInput[
       const room =
         (Number(state.equity) * state.hello.caps.max_weight_bps) / 10_000 - heldValue;
       if (Number(slice) > room) continue;
+      if (st.buys === 0) st.firstSeq = state.seq;
       st.buys += 1;
-      if (st.firstSeq < 0) st.firstSeq = state.seq;
       st.lastBuySeq = state.seq;
       orders.push({
         side: 'buy',

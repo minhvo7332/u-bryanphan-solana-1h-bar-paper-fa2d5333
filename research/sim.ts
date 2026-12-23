@@ -2,45 +2,10 @@
 // fill.ts over slices of the kit's dev window. Validates by reproducing the
 // kit grade-local full-dev score exactly; then walk-forward gates the live
 // engine on five overlapping 72-bar windows (the final window is 72 bars).
-import { readFileSync } from 'node:fs';
-import { gunzipSync } from 'node:zlib';
-import { replay, buyAndHold, type Bar, type SymbolInfo, type Strategy } from './fill.ts';
+import { replay, buyAndHold, type Bar, type Strategy } from './fill.ts';
+import { loadDataset, SYMBOLS } from './dataset.ts';
 import { createStrategy, DEFAULT_PARAMS, type DipParams } from '../strategy.ts';
 
-export const SYMBOLS: SymbolInfo[] = [
-  { symbol: 'FARTCOIN', price_scale: 10, qty_scale: 6 },
-  { symbol: 'JITOSOL', price_scale: 7, qty_scale: 9 },
-  { symbol: 'POPCAT', price_scale: 11, qty_scale: 9 },
-  { symbol: 'RAY', price_scale: 9, qty_scale: 6 },
-  { symbol: 'SOL', price_scale: 7, qty_scale: 9 },
-  { symbol: 'WETH', price_scale: 6, qty_scale: 8 },
-  { symbol: 'WIF', price_scale: 10, qty_scale: 6 },
-];
-
-export function loadDataset(kitDir: string): Map<string, Bar[]> {
-  const series = new Map<string, Bar[]>();
-  for (const s of SYMBOLS) {
-    const raw = gunzipSync(readFileSync(`${kitDir}/dataset/bars/${s.symbol}.ndjson.gz`)).toString('utf8');
-    const bars: Bar[] = raw
-      .trim()
-      .split('\n')
-      .map((line) => {
-        const b = JSON.parse(line);
-        return {
-          symbol: s.symbol,
-          t: b.t,
-          o: BigInt(b.o),
-          h: BigInt(b.h),
-          l: BigInt(b.l),
-          c: BigInt(b.c),
-          o_depth: b.o_depth.map((d: string) => BigInt(d)),
-          c_depth: b.c_depth.map((d: string) => BigInt(d)),
-        };
-      });
-    series.set(s.symbol, bars);
-  }
-  return series;
-}
 
 export const fmtUsd = (micro: bigint): string => {
   const neg = micro < 0n;
@@ -132,4 +97,4 @@ function main(): void {
   );
 }
 
-main();
+if (process.argv[1]?.endsWith('sim.ts')) main();
